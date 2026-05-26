@@ -1,0 +1,182 @@
+FLOWDESK – SUPPORT KNOWLEDGE BASE & TERMS OF SERVICE
+=====================================================
+Last Updated: May 2026
+
+-----------------------------------------------------------
+ABOUT FLOWDESK
+-----------------------------------------------------------
+FlowDesk is a cloud-based project management and team collaboration SaaS platform.
+It helps teams plan, track, and ship work efficiently using boards, timelines, and automated workflows.
+FlowDesk is built for startups, agencies, and growing teams of all sizes.
+Website: www.flowdesk.io
+Support Email: support@flowdesk.io
+Sales Email: sales@flowdesk.io
+Headquarters: San Francisco, CA, USA
+
+-----------------------------------------------------------
+PRODUCTS & FEATURES
+-----------------------------------------------------------
+FlowDesk offers the following core features:
+- Kanban Boards: Drag-and-drop task management with custom columns and labels.
+- Timeline View: Gantt-style timeline to plan sprints and deadlines visually.
+- Team Workspaces: Separate workspaces for different teams or clients.
+- Automations: Set trigger-based rules (e.g., "When task is completed, notify manager").
+- Integrations: Connect with Slack, GitHub, Google Drive, Notion, and Zapier.
+- Time Tracking: Log hours directly on tasks.
+- Reporting Dashboard: Visual reports on team velocity, task completion, and bottlenecks.
+- Guest Access: Invite external clients or contractors with limited view-only access.
+- Mobile App: Available on iOS and Android.
+
+-----------------------------------------------------------
+PRICING PLANS
+-----------------------------------------------------------
+1. FREE PLAN – $0/month
+   - Up to 3 users
+   - Up to 5 active projects
+   - Basic Kanban board only
+   - 1 GB storage
+   - No automations
+   - Community support only
+
+2. STARTER PLAN – $12/user/month (billed monthly) or $9/user/month (billed annually)
+   - Up to 15 users
+   - Unlimited projects
+   - Kanban + Timeline view
+   - 10 automations/month
+   - 20 GB storage
+   - Email support (response within 48 hours)
+
+3. PRO PLAN – $25/user/month (billed monthly) or $19/user/month (billed annually)
+   - Unlimited users
+   - Unlimited projects
+   - All views including Timeline, Calendar, and Workload
+   - Unlimited automations
+   - 100 GB storage
+   - Priority email + chat support (response within 12 hours)
+   - Advanced reporting dashboard
+   - Guest access (up to 10 guests)
+
+4. ENTERPRISE PLAN – Custom pricing
+   - Everything in Pro
+   - SSO (Single Sign-On) and SAML support
+   - Custom integrations and API access
+   - Dedicated account manager
+   - SLA guarantee (99.9% uptime)
+   - Onboarding and training sessions
+   - Unlimited storage
+   - Contact sales@flowdesk.io for a quote
+
+-----------------------------------------------------------
+FREE TRIAL
+-----------------------------------------------------------
+All new users get a 14-day free trial of the PRO plan with no credit card required.
+After the trial ends, the account automatically downgrades to the FREE plan.
+Users will be notified via email 3 days before the trial expires.
+To continue using Pro features, the user must add a payment method and select a plan.
+
+-----------------------------------------------------------
+BILLING & PAYMENTS
+-----------------------------------------------------------
+- FlowDesk accepts Visa, Mastercard, American Express, and PayPal.
+- Billing is processed on the same date each month or year depending on the billing cycle.
+- Invoices are emailed automatically to the account owner's email address.
+- Taxes may apply depending on the user's country or state.
+- Annual plans are charged upfront for the full year.
+- To update payment method: go to Settings > Billing > Payment Method.
+
+-----------------------------------------------------------
+REFUND POLICY
+-----------------------------------------------------------
+- Monthly plans: No refunds are issued for partial months. You can cancel anytime and retain access until the end of the billing period.
+- Annual plans: Refunds are available within 30 days of purchase if you haven't exceeded 1,000 tasks created or 5 active team members. After 30 days, no refunds are issued.
+- Free plan: No charges, so no refunds applicable.
+- To request a refund, email support@flowdesk.io with subject line "Refund Request – [Your Account Email]".
+
+-----------------------------------------------------------
+CANCELLATION POLICY
+-----------------------------------------------------------
+- You can cancel your subscription at any time from Settings > Billing > Cancel Subscription.
+- After cancellation, you retain access to paid features until the end of the current billing cycle.
+- After the cycle ends, the account is downgraded to the Free plan.
+- Your data is retained for 90 days after downgrade. After 90 days, data may be permanently deleted.
+- To reactivate, simply select a new plan from Settings > Billing.
+
+-----------------------------------------------------------
+ACCOUNT MANAGEMENT
+-----------------------------------------------------------
+How to reset your password:
+- Go to www.flowdesk.io/login and click "Forgot Password".
+- Enter your registered email address.
+- Check your inbox for a password reset link (valid for 30 minutes).
+- If you don't receive the email, check your spam folder or contact support@flowdesk.io.
+
+How to invite team members:
+- Go to Settings > Team > Invite Members.
+- Enter the email addresses of the people you want to invite.
+- Choose their role: Admin, Member, or Viewer.
+- They will receive an email invite and can join by clicking the link.
+- Invites expire after 7 days. You can resend from Settings > Team > Pending Invites.
+
+How to change your email address:
+- Go to Settings > Profile > Email and enter your new email.
+- A verification link will be sent to the new email address.
+- Click the link to confirm the change.
+
+How to delete your account:
+- Go to Settings > Account > Delete Account.
+- You will be asked to confirm by typing "DELETE" in the input field.
+- All data will be permanently deleted within 30 days.
+- This action is irreversible.
+
+-----------------------------------------------------------
+DATA & PRIVACY
+-----------------------------------------------------------
+- FlowDesk stores all user data on AWS servers located in the US and EU.
+- Data is encrypted at rest (AES-256) and in transit (TLS 1.2+).
+- FlowDesk does not sell user data to third parties.
+- FlowDesk is GDPR compliant for EU users.
+- Users can request a full export of their data at any time from Settings > Account > Export Data.
+- FlowDesk retains data for 90 days after account deletion before permanent erasure.
+
+-----------------------------------------------------------
+INTEGRATIONS
+-----------------------------------------------------------
+FlowDesk integrates with the following tools:
+- Slack: Get task notifications and updates directly in Slack channels.
+- GitHub: Link pull requests and commits to FlowDesk tasks.
+- Google Drive: Attach Drive files directly to tasks.
+- Notion: Sync Notion pages with FlowDesk projects.
+- Zapier: Connect FlowDesk to 5000+ apps via Zapier workflows.
+- API Access: Available on Enterprise plan. Documentation at docs.flowdesk.io/api.
+
+-----------------------------------------------------------
+UPTIME & SUPPORT
+-----------------------------------------------------------
+- FlowDesk targets 99.9% uptime for all paid plans.
+- Scheduled maintenance is communicated 24 hours in advance via email and status.flowdesk.io.
+- For real-time status and incidents, visit: status.flowdesk.io.
+- Support channels:
+  - Free plan: Community forum at community.flowdesk.io
+  - Starter: Email support, response within 48 hours
+  - Pro: Priority email + live chat, response within 12 hours
+  - Enterprise: Dedicated account manager + phone support
+
+-----------------------------------------------------------
+ACCEPTABLE USE POLICY
+-----------------------------------------------------------
+Users may NOT use FlowDesk to:
+- Store or share illegal, harmful, or offensive content.
+- Attempt to reverse-engineer or exploit the platform.
+- Use automated bots or scrapers on the platform without written permission.
+- Resell or sublicense FlowDesk services without a written agreement.
+Violation of these terms may result in immediate account suspension without refund.
+
+-----------------------------------------------------------
+CONTACT
+-----------------------------------------------------------
+General Support: support@flowdesk.io
+Sales & Enterprise: sales@flowdesk.io
+Privacy Concerns: privacy@flowdesk.io
+Website: www.flowdesk.io
+Status Page: status.flowdesk.io
+Documentation: docs.flowdesk.io
